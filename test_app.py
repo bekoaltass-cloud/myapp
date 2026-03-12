@@ -32,3 +32,9 @@ def test_greet(client):
     response = client.get('/greet/Bob')
     assert response.status_code == 200
     assert response.data == b"Hello, Bob!"
+
+
+def test_about(client):
+    response = client.get('/about')
+    assert response.status_code == 200
+    assert b'About' in response.data

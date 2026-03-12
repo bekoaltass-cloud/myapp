@@ -20,3 +20,8 @@ def greet(name):
 
 if __name__ == '__main__':
     app.run(debug=True)
+
+
+@app.route('/about')
+def about():
+    return '<h1>About</h1><p>A simple Flask web application.</p>'
